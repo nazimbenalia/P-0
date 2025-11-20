@@ -1,0 +1,1 @@
+print('KONNICHIWA SENSEI')
